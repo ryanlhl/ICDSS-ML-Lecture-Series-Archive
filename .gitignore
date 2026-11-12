@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets the notebooks download on first run
+data/
+
+# Python
+__pycache__/
